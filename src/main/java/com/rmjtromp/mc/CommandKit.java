@@ -120,7 +120,6 @@ public final class CommandKit {
 
         private Command(String name) {
             super(name);
-            Objects.requireNonNull(executor, "Executor cannot be null");
             this.usageMessage = "";
         }
 
