@@ -145,14 +145,19 @@ public final class CommandKit {
             }
         }
 
-        public org.bukkit.command.Command setExecutor(CommandExecutor executor) {
+        public Command setExecutor(CommandExecutor executor) {
             Objects.requireNonNull(executor, "Executor cannot be null");
             this.executor = executor;
             return this;
         }
 
-        public org.bukkit.command.Command setTabCompleter(TabCompleter completer) {
+        public Command setTabCompleter(TabCompleter completer) {
             this.tabCompleter = completer;
+            return this;
+        }
+
+        public Command setAliases(String...alias) {
+            this.setAliases(Arrays.asList(alias));
             return this;
         }
 
