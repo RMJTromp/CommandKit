@@ -71,11 +71,19 @@
             <scope>compile</scope>
         </dependency>
 
-        <!-- Source: https://hub.spigotmc.org/nexus/#browse/browse:snapshots:org%2Fspigotmc%2Fspigot-api%2F1.21.11-R0.1-SNAPSHOT -->
+        <!--Spigot API-->
         <dependency>
             <groupId>org.spigotmc</groupId>
             <artifactId>spigot-api</artifactId>
-            <version>1.21.11-R0.1-SNAPSHOT</version>
+            <version>1.8.8-R0.1-SNAPSHOT</version>
+            <scope>provided</scope>
+        </dependency>
+        
+        <!--Bukkit API-->
+        <dependency>
+            <groupId>org.bukkit</groupId>
+            <artifactId>bukkit</artifactId>
+            <version>1.8.8-R0.1-SNAPSHOT</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>
